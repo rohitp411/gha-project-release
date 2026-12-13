@@ -28,7 +28,7 @@ jobs:
       - name: run the buildscript
         run: ./build.sh
       - name: upload artifact
-        uses: actions/upload-artifacts@v4
+        uses: actions/upload-artifact@v4
         with:
           name: build-artifact
           key: dist/release-$(cat VERSION)
